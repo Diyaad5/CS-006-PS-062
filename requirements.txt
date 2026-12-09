@@ -1,0 +1,2 @@
+# No external runtime dependencies required.
+# This project uses Python 3.10+ standard library modules (csv, datetime, decimal, unittest, etc.).

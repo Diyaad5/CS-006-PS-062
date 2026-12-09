@@ -1,0 +1,3 @@
+order_id,patient_id,patient_name,ordered_codes,priority,home_collection,collection_slot,last_meal_time,fasting_waiver,distance_km,patient_x_km,patient_y_km,phlebotomist_id
+ORD_001,PAT_101,Meera Krishnan (Synthetic),BASIC_HEALTH|LIPID,ROUTINE,true,2026-12-10 08:00,2026-12-09 19:30,false,6.5,3.0,5.7,PHL_01
+ORD_002,PAT_102,Arjun Patel (Synthetic),CBC|BIOPSY,STAT,false,2026-12-10 22:15,,false,0,0,0,

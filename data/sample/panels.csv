@@ -1,0 +1,3 @@
+panel_code,panel_name,included_tests,bundled_price
+BASIC_HEALTH,Basic Health Checkup (Synthetic),CBC|FBS|URINE_RE,650.00
+METABOLIC_PRO,Metabolic Profile (Synthetic),FBS|LIPID|LFT,1350.00

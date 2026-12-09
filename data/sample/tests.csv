@@ -1,0 +1,8 @@
+test_code,test_name,sample_type,tube_type,fasting_hours,standard_tat_hours,lab_tier,price
+CBC,Complete Blood Count (Synthetic),BLOOD,EDTA,0,4,L1,350.00
+FBS,Fasting Blood Sugar (Synthetic),BLOOD,FLUORIDE,8,3,L1,180.00
+LIPID,Lipid Profile (Synthetic),BLOOD,PLAIN,12,6,L1,650.00
+LFT,Liver Function Test (Synthetic),BLOOD,PLAIN,0,6,L2,700.00
+URINE_RE,Urine Routine Examination (Synthetic),URINE,STERILE_CUP,0,4,L1,200.00
+CULTURE_SWAB,Throat Swab Culture (Synthetic),SWAB,SWAB_TUBE,0,24,L2,900.00
+BIOPSY,Tissue Histopathology (Synthetic),TISSUE,FORMALIN_JAR,0,48,REFERENCE,2200.00

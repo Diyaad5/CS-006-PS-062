@@ -1,0 +1,4 @@
+lab_id,lab_name,tier,open_time,close_time,blood_capacity,urine_capacity,swab_capacity,tissue_capacity,courier_cutoff_time
+LAB_L1_CENTRAL,Central L1 Diagnostics (Synthetic),L1,07:00,21:00,50,30,15,0,14:00
+LAB_L2_METRO,Metro L2 Regional Lab (Synthetic),L2,07:00,22:00,80,50,40,10,16:00
+LAB_REF_NAT,National Reference Lab (Synthetic),REFERENCE,06:00,23:00,200,100,100,50,
